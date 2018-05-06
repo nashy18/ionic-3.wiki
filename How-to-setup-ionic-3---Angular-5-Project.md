@@ -37,7 +37,7 @@ Always make sure every new Ionic update working properly by run the new created 
 
 ## 2. To test on Android or iOS device, first, update Cordova to the latest version.
 
-> **npm install -g cordova**
+**> npm install -g cordova**
 
 Now, remove default generated platform.
 
